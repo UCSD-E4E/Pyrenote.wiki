@@ -1,0 +1,1 @@
+Pyrenote is based heavily on [Audino](https://github.com/midas-research/audino) as well as [Wavesufer.js](https://github.com/katspaugh/wavesurfer.js). Be sure to check them out!
