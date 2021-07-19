@@ -1,0 +1,16 @@
+Releases
+Once an issue is resolved via a pull request, release notes should be updated with a summary of the changes made. The version/tag number of the release has the following format:
+
+```v[major].[minor].[patch]```
+
+major is bumped when a large feature request is merged. minor is bumped when a small feature request is merged. patch is bumped when an existing feature request is updated.
+
+Each set of release notes should follow the following format:
+
+```
+## Notable Changes
+- [Description for the first change made] (#[issue number])
+- [Description for the second change made] (#[issue number])
+- [Description for the third change made] (#[issue number])
+- ...
+```
