@@ -1,4 +1,4 @@
-Releases
+#Releases
 Once an issue is resolved via a pull request, release notes should be updated with a summary of the changes made. The version/tag number of the release has the following format:
 
 ```v[major].[minor].[patch]```
