@@ -7,3 +7,4 @@ To make sure code stays close enough to a standard style, we have a few commands
 **For backend work**:
 
 TBD
+For VSCode users, pylance can highlight pep-8 formatting errors while developing code. Follow [VSCode's documentation](https://code.visualstudio.com/docs/python/linting) to set up pylance as a linter in vscode. 
