@@ -14,3 +14,9 @@ Each set of release notes should follow the following format:
 - [Description for the third change made] (#[issue number])
 - ...
 ```
+
+# Pull Requests
+TBA
+
+# Running Development Builds
+See the readme for first step up assistance. (editor note: should I expand this if I wrote this in readme?) 
