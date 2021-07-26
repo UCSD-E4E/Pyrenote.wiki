@@ -3,7 +3,9 @@ All new changes must be made **on their own branch**. Each branch must then be m
 
 _**Before merging, make sure you have "Squash and Merge" selected, and not "Merge pull request". This will help us clean up the git history!**_
 
-After merging, go to the "Releases" page on the right sidebar and update the latest release with your changes! The proper format to do this is shown in the [Releases](#releases) section. 
+After merging, go to the "Releases" page on the right sidebar and update the latest release with your changes! The proper format to do this is shown in the [Releases](#releases) section.
+
+Changes to the live server will be made every time a new version of the system is released. This will occur each time the release version is updated. The `production` branch runs the most recent stable release of the program and will be updated each time a new stable release is available. This is done by an administrator making a Pull Request to the `production` branch, and this PR must be reviewed by 2 people. Only then is the release squashed and merged into the `production` branch. Then, the administrator will update and deploy this branch on the server instance. 
 
 # Releases
 Once an issue is resolved via a pull request, release notes should be updated with a summary of the changes made. The version/tag number of the release has the following format:
