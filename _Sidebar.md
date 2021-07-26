@@ -1,9 +1,9 @@
 # Overview
-[Home](https://github.com/UCSD-E4E/Pyrenote/wiki/)
+- [Home](https://github.com/UCSD-E4E/Pyrenote/wiki/)
 
 # Development
-[Pull Requests](https://github.com/UCSD-E4E/Pyrenote/wiki/Pull-Requests)
+- [Pull Requests](https://github.com/UCSD-E4E/Pyrenote/wiki/Pull-Requests)
 
-[Releases](https://github.com/UCSD-E4E/Pyrenote/wiki/Releases)
+- [Releases](https://github.com/UCSD-E4E/Pyrenote/wiki/Releases)
 
-[Linting](https://github.com/UCSD-E4E/Pyrenote/wiki/Linting)
+- [Linting](https://github.com/UCSD-E4E/Pyrenote/wiki/Linting)
