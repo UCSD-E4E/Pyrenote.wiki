@@ -9,9 +9,9 @@ Each set of release notes should follow the following format:
 
 ```
 ## Notable Changes
-- [Description for the first change made] (#[issue number])
-- [Description for the second change made] (#[issue number])
-- [Description for the third change made] (#[issue number])
+- [Description for the first change made] (#[issue or PR number])
+- [Description for the second change made] (#[issue or PR number])
+- [Description for the third change made] (#[issue or PR number])
 - ...
 ```
 
