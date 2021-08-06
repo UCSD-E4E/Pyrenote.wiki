@@ -12,4 +12,4 @@
 
 - [Application](https://github.com/UCSD-E4E/Pyrenote/wiki/Application-Usage)
 
-- [API](https://github.com/UCSD-E4E/Pyrenote/wiki/Api)
+- [API](https://github.com/UCSD-E4E/Pyrenote/wiki/API)
