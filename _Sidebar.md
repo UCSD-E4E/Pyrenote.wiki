@@ -10,6 +10,6 @@
 
 # Usage
 
-- [Application]()
+- [Application](https://github.com/UCSD-E4E/Pyrenote/wiki/Application-Usage)
 
-- [API]()
+- [API](https://github.com/UCSD-E4E/Pyrenote/wiki/Api)
